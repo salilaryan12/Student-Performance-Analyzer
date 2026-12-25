@@ -1,0 +1,78 @@
+STUDENT PERFORMANCE MODEL EVALUATION REPORT
+=======================================================
+
+1. PROJECT INFORMATION
+-----------------------------------
+Project: Student Performance Analyzer
+Dataset: UCI Student Performance Dataset
+Model: Random Forest Regressor
+Dataset records: 395
+Dataset features: 32
+
+2. DATASET SPLIT
+-----------------------------------
+Training records: 316
+Testing records: 79
+Total evaluated predictions: 79
+
+3. BEST RANDOM FOREST PARAMETERS
+-----------------------------------
+Number of estimators: 200
+Maximum depth: None
+Minimum samples per leaf: 2
+
+4. MODEL PERFORMANCE
+-----------------------------------
+Mean Absolute Error (MAE): 1.2115
+Mean Squared Error (MSE): 4.1677
+Root Mean Squared Error (RMSE): 2.0415
+R2 Score: 0.7967
+
+5. TOP 15 FEATURE IMPORTANCE
+-----------------------------------
+numerical__G2: 0.798769
+numerical__absences: 0.115475
+categorical__reason_home: 0.018275
+numerical__age: 0.009684
+numerical__G1: 0.004680
+categorical__guardian_mother: 0.003633
+numerical__famrel: 0.003553
+numerical__health: 0.003404
+categorical__reason_course: 0.003289
+numerical__goout: 0.002692
+categorical__romantic_no: 0.002301
+numerical__Walc: 0.002214
+categorical__schoolsup_no: 0.002184
+numerical__studytime: 0.001920
+numerical__Fedu: 0.001910
+
+6. MODEL PERFORMANCE BY AGE GROUP
+-----------------------------------
+           Students     MAE  Average_Error
+Age_Group                                 
+15-16            42  1.2585         0.3308
+17-18            33  1.1846        -0.4020
+19+               4  0.9392        -0.0003
+
+7. MODEL PERFORMANCE BY PREVIOUS GRADE
+-----------------------------------
+                      Students     MAE  Average_Error
+Previous_Grade_Group                                 
+Low (0-9)                   32  1.8477        -0.3187
+Medium (10-14)              30  0.8787         0.3744
+High (15-20)                17  0.6011        -0.0242
+
+8. MODEL LIMITATIONS
+-----------------------------------
+1. The model uses previous grades G1 and G2.
+2. Results are based on a single train-test split.
+3. The dataset contains a relatively small number of records.
+4. Model predictions are estimates, not guaranteed results.
+5. Feature importance does not establish causation.
+6. Subgroup results should be interpreted with group sizes in mind.
+
+9. FINAL SUMMARY
+-----------------------------------
+The model was evaluated on 79 unseen test records.
+Its test MAE was 1.2115 and its R2 score was 0.7967.
+The model's performance should be interpreted alongside its limitations and evaluation results.
